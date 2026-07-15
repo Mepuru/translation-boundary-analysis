@@ -1,0 +1,38 @@
+[project]
+name = "translation-boundary-analysis"
+version = "1.0.0"
+description = "人类与AI翻译文本对比分析——基于翻译技巧、词性分布、统计检验与BERTScore的多维度研究"
+authors = [
+    { name = "Anonymous", email = "anonymous@example.com" },
+]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "seaborn>=0.12",
+    "jieba>=0.42",
+    "bert-score>=0.3",
+    "openpyxl>=3.1",
+    "python-pptx>=1.0",
+]
+
+[project.urls]
+Repository = "https://github.com/anonymous/translation-boundary-analysis"
+Documentation = "https://github.com/anonymous/translation-boundary-analysis"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.md"]
+
+[project.scripts]
+translation-analysis = "translation_boundary.run_all:main"

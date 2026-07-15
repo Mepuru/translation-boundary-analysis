@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Data and working directories (not uploaded to repository)
+*.bak
+Data/
+Prompt/
+Paper/
+Figures_en/
+
+# Agent workspace
+.reasonix/
+
+# Large binaries
+*.pptx
+*.pdf
